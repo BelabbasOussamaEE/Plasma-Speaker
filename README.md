@@ -24,7 +24,7 @@ LM393 comparator compares the biased audio jack signal to a fixed reference (Vre
 Orange connects to the source
 Blue Connects to the drain
 its gate and source are connected to the breadboard via a twisted pair cable to minimize the inductance of the gate connection
-![Interrupter Mosfet Gate driver connetion.jpg](GateConnetion.jpg)
+![Interrupter Mosfet Gate driver connetion.jpg](Gate.jpg)
 
 ---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
 
