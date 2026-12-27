@@ -6,7 +6,8 @@ But in our case ,instead of driving the gate via an arduino and an opto-isolator
 
 The interrupter conditions and amplifies the audio signal to drive the gate of the IRFP260N interrupter MOSFET, while optically isolating the audio source from the high voltage side as represented in the schematic.
 
-***Main Power Supply : Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
+***Main Power Supply : ![Main Power Supply](Main_Power_Supply.jpg)
+Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
 
 ***ZVS driver : ![Driver](Driver.jpg)
 Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007, the chokes used are two rewound ATX power supply transformers (unlike what is shown in the pictures)
@@ -16,7 +17,8 @@ LM393 comparator compares the biased audio jack signal to a fixed reference (Vre
 
 ---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
 
-****High voltage transformer : we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
+****High voltage transformer : ![High Voltage Transformer](High_Voltage_Transformer.jpg)
+we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
 
 ***Calculations : We have only made calculations concerning the interrupter circuit :
 ![Calculations_1](Calculations_1.jpg) 
@@ -26,5 +28,5 @@ LM393 comparator compares the biased audio jack signal to a fixed reference (Vre
 ![Calculations_5](Calculations_5.jpg) 
 
 ***WaveForms : ![A Sample input Waveform](InputWaveform.jpg) 
-![Calculations_5](Calculations_5.jpg) 
+![Calculations_5](input_overlayed_with_Comparator_Output.jpg) 
 
