@@ -8,14 +8,23 @@ But in our case ,instead of driving the gate via an arduino and an opto-isolator
 The interrupter conditions and amplifies the audio signal to drive the gate of the IRFP260N interrupter MOSFET, while optically isolating the audio source from the high voltage side as represented in the schematic.
 ![Schematic](Schematic.jpg)
 
-***Main Power Supply : ![Main Power Supply](Main_Power_Supply.jpg)
+***Main Power Supply : ![Main Power Supply](Main_Power_Supply.jpg) 
+![Rectifier on heatsink](Rectifier.jpg) 
+
 Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
+
 
 ***ZVS driver : ![Driver](Driver.jpg)
 Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007, the chokes used are two rewound ATX power supply transformers (unlike what is shown in the pictures)
 
 ***Interrupter : ![Interrupter](Interrupter.jpg)
 LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signal is low ), its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
+
+-- The interrupter switch's connections are shown in this figure : ![Interrupter Mosfet Connections.jpg](InterrupterMosfet.jpg) 
+Orange connects to the source
+Blue Connects to the drain
+its gate and source are connected to the breadboard via a twisted pair cable to minimize the inductance of the gate connection
+![Interrupter Mosfet Gate driver connetion.jpg](GateConnetion.jpg)
 
 ---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
 
