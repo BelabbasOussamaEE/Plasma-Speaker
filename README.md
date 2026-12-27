@@ -48,3 +48,5 @@ The voltage Scale is 1V/div. as you can see, the comparator output is high when 
 
 It must be notes that this Scheme is only compatible with square wave music , the megalovania track can be found here : https://www.teslacoil.shop/pages/square-music 
 And the phone volume must be raised to a maximum value, to ensure that the audio signal is 1Vp-p
+
+The gate waveforms will be shown in a future update 
