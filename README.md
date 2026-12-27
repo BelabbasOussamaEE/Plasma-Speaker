@@ -46,7 +46,7 @@ This is the output of the Comparator (swings 0.2V to 3.2V) on channel 2, and the
 
 The voltage Scale is 1V/div. as you can see, the comparator output is high when the input is above zero, and low when it is below zero. this causes the electrical arc to ignite (air heats up => positive pressure wave is formed) and extinguish (air cools down => negative pressure wave is formed) ( at the frequency and duty cycle of the musical audio signal), these variations in air pressure propagate as sound that can be heard.
 
-It must be notes that this Scheme is only compatible with square wave music , the megalovania track can be found here : https://www.teslacoil.shop/pages/square-music 
+It must be noted that this Scheme is only compatible with square wave music , the megalovania track can be found here : https://www.teslacoil.shop/pages/square-music 
 And the phone volume must be raised to a maximum value, to ensure that the audio signal is 1Vp-p
 
 The gate waveforms will be shown in a future update 
