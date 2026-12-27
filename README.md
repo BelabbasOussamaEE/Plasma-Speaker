@@ -26,12 +26,12 @@ we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very app
 ![Calculations_1](Calculations_1.jpg) 
 ![Calculations_2](Calculations_2.jpg) 
 ![Calculations_3](Calculations_3.jpg) 
-![Calculations_4](Calculations_4.jpg) ![Comparator output VS input](input_overlayed_with_Comparator_Output.jpg) 
+![Calculations_4](Calculations_4.jpg) 
 ![Calculations_5](Calculations_5.jpg) 
 
 ***WaveForms : This is the output of the Phone's audio jack : 
 ![A Sample input Waveform](InputWaveform.jpg) 
 
 This is the output of the Comparator (swings 0.2V to 3.2V) on channel 2, and the input on channel 1 : 
-![Input_VS_Comparator_OUTPUT](Input_VS_Output .jpg)
+![Input_VS_Comparator_OUTPUT](Input_VS_Output.jpg)
 
