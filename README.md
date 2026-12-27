@@ -35,3 +35,6 @@ we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very app
 This is the output of the Comparator (swings 0.2V to 3.2V) on channel 2, and the input on channel 1 : 
 ![Input_VS_Comparator_OUTPUT](Input_VS_Output.jpg)
 
+The voltage Scale is 1V/div. as you can see, the comparator output is high when the input is above zero, and low when it is below zero. this causes the electrical arc to ignite (air heats up => positive pressure wave is formed) and extinguish (air cools down => negative pressure wave is formed) ( at the frequency and duty cycle of the musical audio signal), these variations in air pressure propagate as sound that can be heard.
+
+It must be notes that this Scheme is only compatible with square wave music , as can be found here : https://www.teslacoil.shop/pages/square-music 
