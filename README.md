@@ -1,12 +1,18 @@
 Demonstration : https://www.youtube.com/shorts/gUqwgbDPX_8
 There are many schemes to generate audio modulated plasma.
 In this project we use the scheme of interrupting the power supply of a ZVS mazzili driver with a low side mosfet, as demonstrated in this following video by @motness "https://youtu.be/sErFXXM91ns"
-But in our case instead of driving the gate via an arduino and an opto-isolator, we use an interrupter circuit that takes the audio signal from a phone's audio jack
-The interrupter conditions and amplifies the audio signal to drive the gate of the IRFP260N interrupter MOSFET, while optically isolating the audio source from the high voltage side as represented in the schematic
 
-Main Power Supply : Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel 
-ZVS driver : Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007
-Interrupter : LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signall is low , its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter
-using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
-High voltage transformer : we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling
+But in our case ,instead of driving the gate via an arduino and an opto-isolator, we use an interrupter circuit that takes the audio signal from a phone's audio jack.
+
+The interrupter conditions and amplifies the audio signal to drive the gate of the IRFP260N interrupter MOSFET, while optically isolating the audio source from the high voltage side as represented in the schematic.
+
+***Main Power Supply : Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
+
+***ZVS driver : Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007.
+
+***Interrupter : LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signall is low , its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
+
+---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
+
+****High voltage transformer : we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
 
