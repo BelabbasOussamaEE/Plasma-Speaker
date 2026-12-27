@@ -8,11 +8,23 @@ The interrupter conditions and amplifies the audio signal to drive the gate of t
 
 ***Main Power Supply : Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
 
-***ZVS driver : Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007.
+***ZVS driver : ![Driver](Driver.jpg)
+Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007, the chokes used are two rewound ATX power supply transformers (unlike what is shown in the pictures)
 
-***Interrupter : LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signall is low , its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
+***Interrupter : ![Interrupter](Interrupter.jpg)
+LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signall is low , its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
 
 ---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
 
 ****High voltage transformer : we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
+
+***Calculations : We have only made calculations concerning the interrupter circuit :
+![Calculations_1](Calculations_1.jpg) 
+![Calculations_2](Calculations_2.jpg) 
+![Calculations_3](Calculations_3.jpg) 
+![Calculations_4](Calculations_4.jpg) 
+![Calculations_5](Calculations_5.jpg) 
+
+***WaveForms : ![A Sample input Waveform](InputWaveform.jpg) 
+![Calculations_5](Calculations_5.jpg) 
 
