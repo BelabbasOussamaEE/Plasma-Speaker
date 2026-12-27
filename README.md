@@ -1,4 +1,4 @@
-Demonstration : https://www.youtube.com/shorts/gUqwgbDPX_8
+Demonstration : https://www.youtube.com/shorts/gUqwgbDPX_8 ![Schematic](Schematic.jpg)
 
 There are many schemes to generate audio modulated plasma.
 In this project we use the scheme of interrupting the power supply of a ZVS mazzili driver with a low side mosfet, as demonstrated in this following video by @motness "https://youtu.be/sErFXXM91ns"
