@@ -1,4 +1,4 @@
-Demonstration : https://www.youtube.com/shorts/gUqwgbDPX_8 ![Schematic](Schematic.jpg)
+Demonstration : https://www.youtube.com/shorts/gUqwgbDPX_8 
 
 There are many schemes to generate audio modulated plasma.
 In this project we use the scheme of interrupting the power supply of a ZVS mazzili driver with a low side mosfet, as demonstrated in this following video by @motness "https://youtu.be/sErFXXM91ns"
@@ -6,6 +6,7 @@ In this project we use the scheme of interrupting the power supply of a ZVS mazz
 But in our case ,instead of driving the gate via an arduino and an opto-isolator, we use an interrupter circuit that takes the audio signal from a phone's audio jack.
 
 The interrupter conditions and amplifies the audio signal to drive the gate of the IRFP260N interrupter MOSFET, while optically isolating the audio source from the high voltage side as represented in the schematic.
+![Schematic](Schematic.jpg)
 
 ***Main Power Supply : ![Main Power Supply](Main_Power_Supply.jpg)
 Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase full bridge rectifier module, then filtered by 2X 6800uF electrolytic capacitors in parallel .
