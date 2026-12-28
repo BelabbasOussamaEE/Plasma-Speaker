@@ -57,9 +57,11 @@ Special thanks to the WAMEEDH scientific club as a whole for providing missing t
 
 
 Collaborators :
-@AdemDjellabi : -Helped in the soldering of the driver and Mosfet connections.
+@AdemDjellabi : 
 
                 -Preparing the HV Transformer Oil bath.
+
+                -Helped in the soldering of the driver and Mosfet connections.
                 
                 -Verifying the Breadboard Connections.
                 
