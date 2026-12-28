@@ -65,7 +65,7 @@ Collaborators :
                 
                 -Verifying the Breadboard Connections.
                 
-@Boussaad-BELOUNIS : -Replacing a Blown IRFP260N mosfet pair after Catastrophic failure, (in the first attempt , we used a DC flyback taken from an old TV, during operation, a corona discharge formed between the ferrite core and the primary coil ,the subsequently mosfets failed and shorted ,we suspect that the flyback was over-driven causing internal arcing to the core.
+@Boussaad-BELOUNIS : -Replacing a Blown IRFP260N mosfet pair after Catastrophic failure, (in the first attempt , we used a DC flyback taken from an old TV, during operation, a corona discharge formed between the ferrite core and the primary coil ,subsequently,the mosfets failed and shorted out ,we suspect that the flyback was over-driven causing internal arcing to the core.
 
 @yourduck : -Helped in the soldering of the Interrupter mosfet connections.
 
