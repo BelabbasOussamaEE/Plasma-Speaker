@@ -53,7 +53,7 @@ The gate waveforms will be shown in a future update
 
 Contributors : 
 
-Special thanks to the WAMEEDH scientific club as a whole and to for providing missing tools and materials.
+Special thanks to the WAMEEDH scientific club as a whole for providing missing tools and materials.
 
 
 Collaborators :
