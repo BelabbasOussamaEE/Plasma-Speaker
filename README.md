@@ -58,7 +58,9 @@ Special thanks to the WAMEEDH scientific club as a whole for providing missing t
 
 Collaborators :
 @AdemDjellabi : -Helped in the soldering of the driver and Mosfet connections.
+
                 -Preparing the HV Transformer Oil bath.
+                
                 -Verifying the Breadboard Connections.
                 
 @BoussadBellonis : -Replacing a Blown IRFP260N mosfet pair after Catastrophic failure, (in the first attempt , we used a DC flyback taken from an old TV, during operation, a corona discharge formed between the ferrite core and the primary coil,we suspect that the flyback was over-driven causing internal arcing to the core.
