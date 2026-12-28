@@ -61,13 +61,14 @@ Collaborators :
 
                 -Preparing the HV Transformer Oil bath.
 
-                -Helped in the soldering of the driver and Mosfet connections.
+                -Helped in the soldering of the driver circuit.
                 
                 -Verifying the Breadboard Connections.
                 
-@BoussadBellonis : -Replacing a Blown IRFP260N mosfet pair after Catastrophic failure, (in the first attempt , we used a DC flyback taken from an old TV, during operation, a corona discharge formed between the ferrite core and the primary coil,we suspect that the flyback was over-driven causing internal arcing to the core.
+@BoussadBellonis : -Replacing a Blown IRFP260N mosfet pair after Catastrophic failure, (in the first attempt , we used a DC flyback taken from an old TV, during operation, a corona discharge formed between the ferrite core and the primary coil ,the subsequently mosfets failed and shorted ,we suspect that the flyback was over-driven causing internal arcing to the core.
+
+@yourduck : -Helped in the soldering of the Interrupter mosfet connections.
 
 @dexterab : -Recording of the interrupter input and output signal waveforms.
 
-
-
+@ghilas
