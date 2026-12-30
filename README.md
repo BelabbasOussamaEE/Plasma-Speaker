@@ -18,18 +18,18 @@ Two 230V to 12V UPS transformers in series, rectified by a KBPC5010 single phase
 Two IRFP260N mosfets with an isolated 12V wall adapter as a gate supply , and 1uf 250V non polarized resonant tank capacitor, feedback diodes are UF4007, the chokes used are two rewound ATX power supply transformers (unlike what is shown in the pictures)
 
 ***Interrupter : ![Interrupter](Interrupter.jpg)
-LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when no signal is low ), its ouput drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
+LM393 comparator compares the biased audio jack signal to a fixed reference (Vref > Vbias => Plasma extinguishes when signal is below or equal to zero ), its output drives the LED of an opto-coupler,the photo transistor side drives the bases of a complementary push-pull amplifier, which insures the fast switching of the interrupter MOSFET.The audio source side is powered by a 3.7V 18650 lithium cell , the MOSFET side is powered by another 12V adapter.
 
 -- The interrupter switch's connections are shown in this figure : ![Interrupter Mosfet Connections.jpg](InterrupterMosfet.jpg) 
 Orange connects to the source
 Blue Connects to the drain
-its gate and source are connected to the breadboard via a twisted pair cable to minimize the inductance of the gate connection
+its gate and source are connected to the breadboard via a twisted pair cable to minimize the inductance of the gate loop
 ![Interrupter Mosfet Gate driver connetion.jpg](Gate.jpg)
 
----using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low.
+---using a different 12V adapter insures that the ZVS driver always oscillates even when the audio signal is low or zero
 
 ****High voltage transformer : ![High Voltage Transformer](High_Voltage_Transformer.jpg)
-we wound a 3 turns primary of 2.5mm isolated copper wire and 500 turns (very approximate) secondary of 0.1mm enameled copper wire, on a old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
+we wound a 3 turns primary of 2.5mm isolated copper wire and (20kv/(37*pi))*3 = 516 turns (very approximate) secondary of 0.1mm enameled copper wire, on an old TV flyback transformer core, air gap is removed, and vegetable oil is used for isolation and cooling.
 
 ***Calculations : We have only made calculations concerning the interrupter circuit :
 ![Calculations_1](Calculations_1.jpg) 
@@ -71,4 +71,8 @@ Collaborators :
 
 @dexterab : -Recording of the interrupter input and output signal waveforms.
 
-@Ghi06les : -
+@saadouali-hash : -Repairing the driver casing. 
+                  -designing a pcb layout for the interrupter module. (to be shown in a future update).
+                  -realizing the pcb board for the interrupter module. (to be shown in a future update).
+
+
