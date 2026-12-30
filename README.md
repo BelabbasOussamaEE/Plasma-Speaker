@@ -74,6 +74,6 @@ Collaborators :
 @saadouali-hash : -Repairing the driver casing. 
                   -designing a pcb layout for the interrupter module. (to be shown in a future update).
                   -realizing the pcb board for the interrupter module. (to be shown in a future update).
-                  -Studied the driver's operating principle under the guidance of Oussama Belabbas.
+                  -Studied the driver's operating principle .
 
 
